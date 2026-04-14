@@ -1,0 +1,61 @@
+.pixel-avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar-pixel {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+  border: 4px solid #fbbf24;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.avatar-pixel::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 4px,
+    rgba(251, 191, 36, 0.3) 4px,
+    rgba(251, 191, 36, 0.3) 8px
+  );
+  pointer-events: none;
+}
+
+.avatar-emoji {
+  font-size: 40px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.avatar-level {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: #fbbf24;
+  margin-top: 5px;
+}
+
+.avatar-name {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: #c084fc;
+  text-align: center;
+}

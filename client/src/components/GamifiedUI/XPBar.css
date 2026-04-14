@@ -1,0 +1,54 @@
+.xp-bar-container {
+  width: 250px;
+}
+
+.xp-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 10px;
+}
+
+.xp-label, .level-label {
+  font-family: 'Press Start 2P', monospace;
+  color: #fbbf24;
+}
+
+.xp-bar {
+  width: 100%;
+  height: 20px;
+  background: #0f172a;
+  border: 2px solid #fbbf24;
+  overflow: hidden;
+  position: relative;
+}
+
+.xp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #06b6d4 0%, #c084fc 100%);
+  transition: width 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.xp-glint {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  animation: glint 2s infinite;
+}
+
+@keyframes glint {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.xp-next-reward {
+  font-size: 8px;
+  color: #a78bfa;
+  margin-top: 5px;
+  font-family: 'Press Start 2P', monospace;
+}

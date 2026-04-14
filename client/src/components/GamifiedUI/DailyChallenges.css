@@ -1,0 +1,59 @@
+.daily-challenges {
+  background: rgba(30, 27, 75, 0.6);
+  border: 3px solid #c084fc;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.daily-challenges h3 {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.challenges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.challenge-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 2px solid #a78bfa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.challenge-card.completed {
+  border-color: #fbbf24;
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.2), rgba(6, 182, 212, 0.2));
+}
+
+.challenge-icon {
+  font-size: 30px;
+}
+
+.challenge-info {
+  flex: 1;
+}
+
+.challenge-name {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: #fbbf24;
+  margin-bottom: 5px;
+}
+
+.challenge-reward {
+  font-size: 10px;
+  color: #a78bfa;
+}
+
+.claim-btn {
+  padding: 5px 10px;
+  font-size: 8px;
+}

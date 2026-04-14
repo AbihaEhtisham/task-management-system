@@ -1,0 +1,13 @@
+.productivity-chart {
+  background: rgba(30, 27, 75, 0.6);
+  border: 3px solid #c084fc;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .productivity-chart {
+    padding: 10px;
+  }
+}

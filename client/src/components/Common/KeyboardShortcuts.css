@@ -1,0 +1,58 @@
+.keyboard-shortcuts {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.shortcuts-toggle {
+  width: 40px;
+  height: 40px;
+  background: rgba(0,0,0,0.7);
+  border: 2px solid #fbbf24;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.shortcuts-toggle:hover {
+  transform: scale(1.1);
+  background: rgba(0,0,0,0.9);
+}
+
+.shortcuts-list {
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  background: rgba(0,0,0,0.9);
+  border: 2px solid #fbbf24;
+  padding: 10px;
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.keyboard-shortcuts:hover .shortcuts-list {
+  display: flex;
+}
+
+.shortcut-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: white;
+}
+
+kbd {
+  background: #333;
+  border: 1px solid #fbbf24;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-family: monospace;
+  font-weight: bold;
+}

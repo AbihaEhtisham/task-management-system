@@ -1,0 +1,97 @@
+.alarm-clock-container {
+  margin-bottom: 20px;
+  animation: slideInDown 0.5s ease-out;
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.vibrate {
+  animation: vibrate 0.1s infinite;
+}
+
+@keyframes vibrate {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.alarm-clock {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  border: 4px solid #fbbf24;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+  50% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+}
+
+.alarm-icon {
+  font-size: 48px;
+  animation: shake 0.3s infinite;
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(10deg); }
+  75% { transform: rotate(-10deg); }
+}
+
+.alarm-content {
+  flex: 1;
+}
+
+.alarm-title {
+  font-family: 'Press Start 2P', monospace;
+  color: #fbbf24;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.alarm-task {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.alarm-timer {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 24px;
+  color: #fbbf24;
+  margin-bottom: 10px;
+}
+
+.timer-unit {
+  background: rgba(0,0,0,0.5);
+  padding: 5px;
+  display: inline-block;
+  min-width: 40px;
+  text-align: center;
+}
+
+.defuse-btn {
+  background: #fbbf24;
+  color: #000;
+  border-color: #fff;
+}
+
+.defuse-btn:hover {
+  background: #f59e0b;
+}
