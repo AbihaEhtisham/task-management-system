@@ -158,7 +158,6 @@
   color: #f59e0b;
 }
 
-/* Scrollbar styling for modal */
 .modal-content::-webkit-scrollbar {
   width: 8px;
 }

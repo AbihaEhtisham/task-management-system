@@ -18,8 +18,7 @@ const GamifiedUI = () => {
   const [showShop, setShowShop] = useState(false);
   const [showAchievements, setShowAchievements] = useState(false);
 
-  useEffect(() => {
-    // Check for new achievements and show confetti
+  useEffect(() => { // Check for new achievements and show confetti
     const newAchievement = localStorage.getItem('newAchievement');
     if (newAchievement) {
       setShowConfetti(true);
@@ -36,13 +35,11 @@ const GamifiedUI = () => {
 
   const activeTasks = tasks.filter(t => !t.completed);
   const completionRate = tasks.length === 0 ? 0 : (tasks.filter(t => t.completed).length / tasks.length) * 100;
-
   return (
     <div className="gamified-ui">
       {showConfetti && <ConfettiEffect />}
       
       <div className="gamified-container">
-        {/* Header with stats */}
         <div className="gamified-header">
           <div className="header-left">
             <PixelAvatar />
@@ -54,7 +51,6 @@ const GamifiedUI = () => {
               </div>
             </div>
           </div>
-          
           <div className="header-right">
             <div className="streak-display">
               🔥 {stats.streak} day streak
@@ -67,17 +63,10 @@ const GamifiedUI = () => {
             </button>
           </div>
         </div>
-
-        {/* Combo Meter */}
         {comboActive && <ComboMeter />}
-
-        {/* Alarm Clock for urgent tasks */}
         {urgentTasks.length > 0 && <AlarmClock tasks={urgentTasks} />}
-
-        {/* Daily Challenges */}
         <DailyChallenges />
 
-        {/* Task Management Section */}
         <div className="tasks-container">
           <div className="tasks-header">
             <h2 className="pixel-text">Active Quests</h2>

@@ -70,3 +70,34 @@
 .glitch {
   animation: glitch 0.3s ease-in-out;
 }
+
+@media (max-width: 600px) {
+  .toggle-track {
+    width: 50px;       /* Shrunk from 70px */
+    height: 26px;      /* Shrunk from 34px */
+    border-radius: 26px;
+  }
+
+  .toggle-thumb {
+    width: 22px;       /* Shrunk from 30px */
+    height: 22px;      /* Shrunk from 30px */
+    font-size: 14px;   /* Icon gets smaller too */
+  }
+
+  /* Adjust the thumb positions for the smaller track */
+  .toggle-thumb.left {
+    left: 2px;
+  }
+
+  .toggle-thumb.right {
+    left: 26px;        /* (Track width 50) - (Thumb width 22) - (Margin 2) */
+  }
+
+  .toggle-label {
+    font-size: 12px;   /* Shrink text label */
+  }
+  
+  .gamified-mode .toggle-label {
+    font-size: 8px;    
+  }
+}

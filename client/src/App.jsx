@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import ProfessionalUI from './components/ProfessionalUI/ProfessionalUI';
 import GamifiedUI from './components/GamifiedUI/GamifiedUI';
 import ToggleSwitch from './components/Common/ToggleSwitch';
-import MoodSelector from './components/Common/MoodSelector';
 import { AppProvider } from './context/AppContext';
 import './App.css';
 
@@ -15,26 +14,19 @@ function App() {
     return hour >= 18 || hour < 6;
   });
 
-  const [mood, setMood] = useState('neutral');
-
   useEffect(() => {
     localStorage.setItem('uiMode', isGamified ? 'gamified' : 'professional');
   }, [isGamified]);
 
-  useEffect(() => {
-    // Override mode based on mood
-    if (mood === 'lazy') setIsGamified(true);
-    if (mood === 'focused') setIsGamified(false);
-  }, [mood]);
-
   return (
     <AppProvider>
       <div className={`app ${isGamified ? 'gamified-mode' : 'professional-mode'}`}>
-        <div className="mode-controls">
-          <MoodSelector mood={mood} setMood={setMood} />
-          <ToggleSwitch isGamified={isGamified} setIsGamified={setIsGamified} />
-        </div>
-        
+        <header className="shared-header">
+           <h1>TaskFlow</h1>
+           <div className="mode-controls">
+             <ToggleSwitch isGamified={isGamified} setIsGamified={setIsGamified} />
+           </div>
+        </header>
         {isGamified ? <GamifiedUI /> : <ProfessionalUI />}
       </div>
     </AppProvider>

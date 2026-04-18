@@ -7,7 +7,7 @@
 
 .gamified-container {
   max-width: 1400px;
-  margin: 0 auto;
+  margin-top: 60px;
 }
 
 /* Header Styles */
@@ -257,10 +257,44 @@
 }
 
 .empty-quests {
+  width: 100%;
+  grid-column: 1 / -1;
   text-align: center;
   padding: 60px;
   font-size: 14px;
   color: #a78bfa;
+}
+@media (max-width: 480px) {
+  .gamified-header {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  .header-left, .header-right {
+    width: 100%;
+  }
+  .header-right {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+  .stats-panel {
+    flex-direction: column;
+    width: 100%;
+  }
+  .task-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .pixel-text {
+    font-size: 0.55rem !important;
+    line-height: 1.6;
+  }
+  .coin-display {
+    font-size: 0.7rem;
+  }
+  .gamified-container {
+    padding: 8px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -276,5 +310,6 @@
   .task-grid {
     grid-template-columns: 1fr;
   }
+  
   
 }
